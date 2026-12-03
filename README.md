@@ -51,11 +51,11 @@
       Local-first CS2 demo analysis workbench with 2D replay and round/tick traceability.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Starfie1d1272/cs2-headless-observer"><b>cs2-headless-observer</b></a><br/>
-      无头 GOTV 客户端 · Rust<br/>
-      <img src="https://img.shields.io/github/stars/Starfie1d1272/cs2-headless-observer?style=flat-square" alt="cs2-headless-observer stars" />
-      <img src="https://img.shields.io/github/v/release/Starfie1d1272/cs2-headless-observer?style=flat-square&color=4f46e5" alt="cs2-headless-observer release" /><br/>
-      Headless Windows CS2 GOTV client streaming live match events as JSON without the game renderer.
+      <a href="https://github.com/Starfie1d1272/cs2-roundsense"><b>RoundSense</b></a><br/>
+      局内经济助手<br/>
+      <img src="https://img.shields.io/github/stars/Starfie1d1272/cs2-roundsense?style=flat-square" alt="RoundSense stars" />
+      <img src="https://img.shields.io/github/v/release/Starfie1d1272/cs2-roundsense?style=flat-square&color=4f46e5" alt="RoundSense release" /><br/>
+      Real-time in-game CS2 economy guidance and buy advisor powered by read-only GSI.
     </td>
   </tr>
   <tr>
@@ -76,7 +76,7 @@
   </tr>
 </table>
 
-### 🔗 CS2 Ecosystem · 赛事工具链
+### 🔗 CS2 Ecosystem · CS2 工具生态
 
 <p align="center">
   <picture>
@@ -85,10 +85,12 @@
   </picture>
 </p>
 
+**Shared Infrastructure · 共享基础设施**：[cs2-toolkit](https://github.com/Starfie1d1272/cs2-toolkit) · [cs2-demo-format](https://github.com/Starfie1d1272/cs2-demo-format) · [cs2-headless-observer](https://github.com/Starfie1d1272/cs2-headless-observer) · [rival-rating](https://github.com/Starfie1d1272/rival-rating)
+
 <details>
 <summary><b>📦 More Projects &amp; Research · 延伸项目（CS2 数据研究 / AI Agent / 科研计算）</b></summary>
 
-- **CS2 Data & Libraries**: [cs2-demo-format](https://github.com/Starfie1d1272/cs2-demo-format) · [rival-rating](https://github.com/Starfie1d1272/rival-rating) · [cs2-roundsense](https://github.com/Starfie1d1272/cs2-roundsense) · [cs2-c4-damage](https://github.com/Starfie1d1272/cs2-c4-damage) · [CS2-Pro-Settings](https://github.com/Starfie1d1272/CS2-Pro-Settings)
+- **CS2 Research & Datasets**: [CS2-Pro-Settings](https://github.com/Starfie1d1272/CS2-Pro-Settings)
 - **AI Agent & Context**: [dsh-github-skills](https://github.com/Starfie1d1272/dsh-github-skills) · [dsh-v4-anchor](https://github.com/Starfie1d1272/dsh-v4-anchor) · [personal-context](https://github.com/Starfie1d1272/personal-context)
 - **Science & Computation**: [conop9-penalty-validation](https://github.com/Starfie1d1272/conop9-penalty-validation) · [planetary-geochemistry-coursework](https://github.com/Starfie1d1272/planetary-geochemistry-coursework)
 
