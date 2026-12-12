@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://starfie1d.top"><img src="https://img.shields.io/badge/Academic_Website-starfie1d.top-0f172a?style=flat-square&logo=googlechrome&logoColor=white" alt="Academic Website" /></a>
+  <a href="https://starfie1d.top"><img src="https://img.shields.io/badge/Homepage-starfie1d.top-0f172a?style=flat-square&logo=googlechrome&logoColor=white" alt="Personal homepage" /></a>
+  <a href="https://academic.starfie1d.top"><img src="https://img.shields.io/badge/Academic-academic.starfie1d.top-245778?style=flat-square" alt="Academic website" /></a>
   <a href="https://work.starfie1d.top"><img src="https://img.shields.io/badge/Portfolio-work.starfie1d.top-4f46e5?style=flat-square&logo=astro&logoColor=white" alt="Project Portfolio" /></a>
-  <a href="https://starfie1d.top/uploads/CV_English.pdf"><img src="https://img.shields.io/badge/Academic_CV-PDF-0f766e?style=flat-square&logo=latex&logoColor=white" alt="Academic CV" /></a>
+  <a href="https://academic.starfie1d.top/uploads/CV_English.pdf"><img src="https://img.shields.io/badge/Academic_CV-PDF-0f766e?style=flat-square&logo=latex&logoColor=white" alt="Academic CV" /></a>
   <a href="mailto:xinyu@starfie1d.top"><img src="https://img.shields.io/badge/Email-xinyu%40starfie1d.top-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -140,4 +141,4 @@
 
 **🪐 Find me elsewhere** · Nanjing, China
 
-[Website](https://starfie1d.top) · [Portfolio](https://work.starfie1d.top) · [ORCID](https://orcid.org/0009-0001-9137-4942) · [ResearchGate](https://www.researchgate.net/profile/Xinyu-Du-34) · [LinkedIn](https://www.linkedin.com/in/xinyu-du-nju/) · [Email](mailto:xinyu@starfie1d.top)
+[Website](https://starfie1d.top) · [Academic](https://academic.starfie1d.top) · [Photography](https://starfie1d.top/gallery/) · [Portfolio](https://work.starfie1d.top) · [ORCID](https://orcid.org/0009-0001-9137-4942) · [ResearchGate](https://www.researchgate.net/profile/Xinyu-Du-34) · [LinkedIn](https://www.linkedin.com/in/xinyu-du-nju/) · [Email](mailto:xinyu@starfie1d.top)
